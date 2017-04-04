@@ -103,7 +103,7 @@ Once the password is updated successfully in the Mongo DB it will direct to Home
 **Mongo DB Update Success Page:**
 
 This is the Mongo DB page where you can find the password has been updated successfully.
-![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Update.PNG)
+https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/DeleteSuccessPage1.PNG
 
 **Delete Page:**
 Once you click the Remove account then it will delete current account from the Mongo DB.
