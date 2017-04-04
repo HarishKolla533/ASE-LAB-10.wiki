@@ -58,7 +58,6 @@ This is the index page of the application which contains two buttons â€œSign Inâ
 
 **Registration Page:**
 This is the registration page of the application. It contains the fields like First name, Username, Email, Password and Confirm Password after entering the values in these fields it will the data into the Mongo DB
-![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/RegistrationPage.png)
 
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/Registration%20Page%20Details.PNG)
 
@@ -103,7 +102,7 @@ Once the password is updated successfully in the Mongo DB it will direct to Home
 **Mongo DB Update Success Page:**
 
 This is the Mongo DB page where you can find the password has been updated successfully.
-https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/DeleteSuccessPage1.PNG
+![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/DeleteSuccessPage1.PNG)
 
 **Delete Page:**
 Once you click the Remove account then it will delete current account from the Mongo DB.
