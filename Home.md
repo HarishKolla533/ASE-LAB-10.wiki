@@ -73,8 +73,7 @@ This is the MLab page where we can find the user details after successful regist
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Registar.PNG)
 
 **Login Page:**
-
-	This is the Login page of the application which contains two fields namely Username and Password when you enter the values in the fields and click “Sign In” button. It will check the values in the Mongo DB and if the user with the values exists then the login is successful.
+This is the Login page of the application which contains two fields namely Username and Password when you enter the values in the fields and click “Sign In” button. It will check the values in the Mongo DB and if the user with the values exists then the login is successful.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/Login%20Page.PNG)
 
 **Login Failure Page:**
@@ -108,7 +107,6 @@ This is the Mongo DB page where you can find the password has been updated succe
 
 **Delete Page:**
 Once you click the Remove account then it will delete current account from the Mongo DB.
-![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Registar.PNG)
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/DeletePage.PNG)
 
 **Mongo DB Delete Success Page:**
