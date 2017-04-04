@@ -59,7 +59,6 @@ This is the index page of the application which contains two buttons “Sign In�
 **Registration Page:**
 
 	This is the registration page of the application. It contains the fields like First name, Username, Email, Password and Confirm Password after entering the values in these fields it will the data into the Mongo DB
-
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/RegistrationPage.png)
 
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/Registration%20Page%20Details.PNG)
@@ -67,71 +66,55 @@ This is the index page of the application which contains two buttons “Sign In�
 **Registration Success Page:**
 	
 After the registration is successful it will display a message that the “Registration Successful”.
-
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/Registration%20Successful.PNG)
-
 
 **Mongo DB Registration Success Page:**
 
-	This is the MLab page where we can find the user details after successful registration.
-
+This is the MLab page where we can find the user details after successful registration.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Registar.PNG)
 
 **Login Page:**
 
 	This is the Login page of the application which contains two fields namely Username and Password when you enter the values in the fields and click “Sign In” button. It will check the values in the Mongo DB and if the user with the values exists then the login is successful.
-
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/Login%20Page.PNG)
 
 **Login Failure Page:**
 
 	If the user data is not matched with any of the values in the Mongo Db then it will display a message that “Login Failure”.
-
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/Login%20Failure.PNG)
 
 **Mongo DB Data Page:**
-
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Registar.PNG)
 
 **Home Page:**
-
-	Once the Login is successful then it will be directed to Home Page where you can find all the users list and also options to update and delete current users account details.
-
+Once the Login is successful then it will be directed to Home Page where you can find all the users list and also options to update and delete current users account details.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/HomePage.PNG)
 
 **Update Page:**
 
-	This is the Update Page of the application which contains a field to change the password. Once you enter the password to be changed and then click “Update” then will update the password in the Mongo DB and directs to Home page showing “Password Updated Successfully”.
-
+This is the Update Page of the application which contains a field to change the password. Once you enter the password to be changed and then click “Update” then will update the password in the Mongo DB and directs to Home page showing “Password Updated Successfully”.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/UpdatePage.PNG)
 
 **Update Success Page:**
 
-	Once the password is updated successfully in the Mongo DB it will direct to Home page showing message “Password Updated Successfully”.
-
+Once the password is updated successfully in the Mongo DB it will direct to Home page showing message “Password Updated Successfully”.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/UpdateDetails.PNG)
 
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/UpdatePageSuccess.PNG)
 
 **Mongo DB Update Success Page:**
 
-	This is the Mongo DB page where you can find the password has been updated successfully.
-
-
+This is the Mongo DB page where you can find the password has been updated successfully.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Update.PNG)
 
 **Delete Page:**
-
-	Once you click the Remove account then it will delete current account from the Mongo DB.
-
+Once you click the Remove account then it will delete current account from the Mongo DB.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20Registar.PNG)
-
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/DeletePage.PNG)
 
 **Mongo DB Delete Success Page:**
 
-	This is the Mongo DB page where you find the user account has been deleted successfully and you cannot find the user details in the documents list.
-
+This is the Mongo DB page where you find the user account has been deleted successfully and you cannot find the user details in the documents list.
 ![](https://github.com/HarishKolla533/ASE-LAB-10/blob/master/Documentation/Screenshots/MongoDB%20delete.PNG)
 
 **Amazon Web Service:**
